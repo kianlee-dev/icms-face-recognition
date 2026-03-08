@@ -1,0 +1,13 @@
+train.yml
+labels.pickle
+*.pickle
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
